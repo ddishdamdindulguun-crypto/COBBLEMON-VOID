@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Lazooka",
+  "nationalPokedexNumber": 1252,
+  "primaryType": "grass",
+  "secondaryType": "fire",
+  "maleRatio": 0.5,
+  "height": 17,
+  "weight": 638,
+  "baseStats": {
+    "hp": 112,
+    "attack": 70,
+    "defence": 70,
+    "special_attack": 110,
+    "special_defence": 65,
+    "speed": 38
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 136,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "overgrow",
+    "h:chlorophyll"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:vinewhip",
+    "8:razorleaf",
+    "11:energyball",
+    "14:solarbeam",
+    "17:ember",
+    "20:flamewheel",
+    "23:flamethrower",
+    "26:fireblast",
+    "40:boomtube"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.lazooka.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

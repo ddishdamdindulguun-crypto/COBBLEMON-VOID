@@ -1,0 +1,80 @@
+{
+  "implemented": true,
+  "name": "Pawnut",
+  "nationalPokedexNumber": 1231,
+  "primaryType": "grass",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 50,
+    "attack": 70,
+    "defence": 65,
+    "special_attack": 25,
+    "special_defence": 55,
+    "speed": 40
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 1,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 65,
+  "experienceGroup": "medium_slow",
+  "catchRate": 255,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field",
+    "grass"
+  ],
+  "baseFriendship": 50,
+  "abilities": [
+    "innerfocus",
+    "weakarmor",
+    "h:angershell"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:harden",
+    "4:leechseed",
+    "7:growth",
+    "11:protect",
+    "16:bulletseed",
+    "22:gigadrain",
+    "26:ingrain",
+    "32:seedbomb",
+    "tm:workup",
+    "tm:protect",
+    "tm:rest",
+    "egg:wormseed",
+    "egg:powerwhip"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.pawnut.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "pawnut_peaknight",
+      "variant": "level_up",
+      "result": "peaknight",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 40
+        }
+      ]
+    }
+  ]
+}

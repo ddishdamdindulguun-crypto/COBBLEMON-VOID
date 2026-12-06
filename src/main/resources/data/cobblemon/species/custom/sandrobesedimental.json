@@ -1,0 +1,63 @@
+{
+  "implemented": true,
+  "name": "Sand Robe Sedimental",
+  "nationalPokedexNumber": 1312,
+  "primaryType": "rock",
+  "secondaryType": "ground",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 80,
+    "attack": 95,
+    "defence": 150,
+    "special_attack": 65,
+    "special_defence": 65,
+    "speed": 25
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge",
+    "29:mudslap",
+    "32:dig",
+    "35:earthpower",
+    "38:earthquake",
+    "20:sedisand"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.sandrobesedimental.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "sedimite"
+}

@@ -1,0 +1,71 @@
+{
+  "implemented": true,
+  "name": "Gillgar",
+  "nationalPokedexNumber": 1373,
+  "primaryType": "water",
+  "secondaryType": "electric",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 584,
+  "baseStats": {
+    "hp": 60,
+    "attack": 50,
+    "defence": 60,
+    "special_attack": 85,
+    "special_defence": 75,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 123,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "torrent",
+    "h:raindish"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:watergun",
+    "8:bubblebeam",
+    "11:surf",
+    "14:hydropump",
+    "17:thundershock",
+    "20:spark",
+    "23:thunderbolt",
+    "26:thunder"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.gillgar.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "gillgar_gillscor",
+      "variant": "item_interact",
+      "result": "gillscor",
+      "requiredContext": "cobblemon:thunder_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    }
+  ]
+}

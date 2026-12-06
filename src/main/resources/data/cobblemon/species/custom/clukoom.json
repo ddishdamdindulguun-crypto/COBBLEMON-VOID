@@ -1,0 +1,63 @@
+{
+  "implemented": true,
+  "name": "Clukoom",
+  "nationalPokedexNumber": 1041,
+  "primaryType": "flying",
+  "secondaryType": "psychic",
+  "maleRatio": -1,
+  "height": 22,
+  "weight": 854,
+  "baseStats": {
+    "hp": 90,
+    "attack": 115,
+    "defence": 90,
+    "special_attack": 130,
+    "special_defence": 110,
+    "speed": 110
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 189,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "keeneye",
+    "h:tangledfeet"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:gust",
+    "8:wingattack",
+    "11:airslash",
+    "14:hurricane",
+    "17:confusion",
+    "20:psybeam",
+    "23:psychic",
+    "26:futuresight",
+    "25:roostruption"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.clukoom.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

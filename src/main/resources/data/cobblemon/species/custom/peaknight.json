@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Peaknight",
+  "nationalPokedexNumber": 1232,
+  "primaryType": "grass",
+  "secondaryType": "fighting",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 70,
+    "attack": 102,
+    "defence": 90,
+    "special_attack": 55,
+    "special_defence": 80,
+    "speed": 105
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  },
+  "baseExperienceYield": 165,
+  "experienceGroup": "medium_slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field",
+    "grass"
+  ],
+  "baseFriendship": 50,
+  "abilities": [
+    "innerfocus",
+    "weakarmor",
+    "h:angershell"
+  ],
+  "moves": [
+    "1:machpunch",
+    "1:tackle",
+    "1:harden",
+    "1:bulletseed",
+    "1:growth",
+    "1:protect",
+    "1:leechseed",
+    "1:gigadrain",
+    "1:ingrain",
+    "26:brickbreak",
+    "30:fakeout",
+    "35:lowkick",
+    "38:trailblaze",
+    "42:facade",
+    "48:seedbomb",
+    "53:highhorsepower",
+    "58:closecombat",
+    "tm:workup",
+    "tm:protect",
+    "tm:rest",
+    "tm:lowsweep",
+    "tm:bulldoze"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.peaknight.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "pawnut"
+}

@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Inflatuft",
+  "nationalPokedexNumber": 1250,
+  "primaryType": "normal",
+  "secondaryType": "water",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 694,
+  "baseStats": {
+    "hp": 82,
+    "attack": 50,
+    "defence": 90,
+    "special_attack": 85,
+    "special_defence": 95,
+    "speed": 110
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 150,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "runaway",
+    "h:adaptability"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:tackle",
+    "20:quickattack",
+    "23:bodyslam",
+    "26:slam",
+    "29:hyperbeam",
+    "32:watergun",
+    "35:bubblebeam",
+    "38:surf"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.inflatuft.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "bouyabee"
+}
