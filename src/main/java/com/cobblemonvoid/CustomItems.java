@@ -18,7 +18,6 @@ public final class CustomItems {
             "ancient_treasure",
             "alien_dna",
             "cosmic_treat",
-            "dragon_scale",
             "car_tire",
             "flame_schematic",
             "wind_schematic",
