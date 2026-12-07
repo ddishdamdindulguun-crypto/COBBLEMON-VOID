@@ -20,6 +20,23 @@
         ],
         "canSeeSky": false
       }
+    },
+    {
+      "id": "sedimite-cosmic",
+      "pokemon": "sedimite",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "level": "5-25",
+      "weight": 12.0,
+      "condition": {
+        "biomes": [
+          "cobblemon_void:cosmic_wastes"
+        ]
+      }
     }
   ]
 }
