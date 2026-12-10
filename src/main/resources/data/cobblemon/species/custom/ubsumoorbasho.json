@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Ub-Sumo/Orbasho",
+  "nationalPokedexNumber": 1397,
+  "primaryType": "cosmic",
+  "secondaryType": "fighting",
+  "maleRatio": -1,
+  "height": 20,
+  "weight": 764,
+  "baseStats": {
+    "hp": 50,
+    "attack": 110,
+    "defence": 85,
+    "special_attack": 115,
+    "special_defence": 110,
+    "speed": 100
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 167,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "levitate",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:powergem",
+    "14:moonblast",
+    "17:karatechop",
+    "20:brickbreak",
+    "23:drainpunch",
+    "26:closecombat"
+  ],
+  "labels": [
+    "custom",
+    "ultra_beast"
+  ],
+  "pokedex": [
+    "cobblemon.species.ubsumoorbasho.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Vampec",
+  "nationalPokedexNumber": 1131,
+  "primaryType": "dark",
+  "secondaryType": "flying",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 40,
+    "attack": 85,
+    "defence": 35,
+    "special_attack": 80,
+    "special_defence": 55,
+    "speed": 105
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "pressure",
+    "h:moxie"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bite",
+    "8:crunch",
+    "11:nightslash",
+    "14:darkpulse",
+    "17:gust",
+    "20:wingattack",
+    "23:airslash",
+    "26:hurricane"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.vampec.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "vampec_draculot",
+      "variant": "level_up",
+      "result": "draculot",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 31
+        }
+      ]
+    }
+  ]
+}

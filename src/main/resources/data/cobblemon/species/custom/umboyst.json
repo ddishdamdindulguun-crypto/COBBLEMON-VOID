@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Umboyst",
+  "nationalPokedexNumber": 1123,
+  "primaryType": "water",
+  "secondaryType": "steel",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 80,
+    "attack": 75,
+    "defence": 135,
+    "special_attack": 75,
+    "special_defence": 85,
+    "speed": 30
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "pearlhoarder",
+    "h:raindish"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:watergun",
+    "20:bubblebeam",
+    "23:surf",
+    "26:hydropump",
+    "29:metalclaw",
+    "32:ironhead",
+    "35:flashcannon",
+    "38:heavyslam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.umboyst.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "molhusk"
+}

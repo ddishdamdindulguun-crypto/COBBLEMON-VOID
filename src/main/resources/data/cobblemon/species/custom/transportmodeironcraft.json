@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Transport Mode Iron Craft",
+  "nationalPokedexNumber": 1080,
+  "primaryType": "rock",
+  "secondaryType": "water",
+  "maleRatio": 0.5,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 100,
+    "attack": 85,
+    "defence": 140,
+    "special_attack": 110,
+    "special_defence": 110,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:watergun",
+    "20:bubblebeam",
+    "23:surf",
+    "26:hydropump"
+  ],
+  "labels": [
+    "custom",
+    "paradox"
+  ],
+  "pokedex": [
+    "cobblemon.species.transportmodeironcraft.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

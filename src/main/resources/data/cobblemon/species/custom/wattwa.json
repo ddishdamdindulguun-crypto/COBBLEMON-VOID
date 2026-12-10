@@ -1,0 +1,70 @@
+{
+  "implemented": true,
+  "name": "Wattwa",
+  "nationalPokedexNumber": 1107,
+  "primaryType": "electric",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 65,
+    "attack": 65,
+    "defence": 50,
+    "special_attack": 80,
+    "special_defence": 50,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "static",
+    "h:lightningrod"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:thundershock",
+    "8:spark",
+    "11:thunderbolt",
+    "14:thunder"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.wattwa.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "wattwa_chiwatwat",
+      "variant": "level_up",
+      "result": "chiwatwat",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 26
+        }
+      ]
+    }
+  ]
+}

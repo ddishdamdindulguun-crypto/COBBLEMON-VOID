@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Trebor",
+  "nationalPokedexNumber": 1212,
+  "primaryType": "rock",
+  "secondaryType": "psychic",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 55,
+    "attack": 65,
+    "defence": 70,
+    "special_attack": 90,
+    "special_defence": 90,
+    "speed": 30
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:confusion",
+    "20:psybeam",
+    "23:psychic",
+    "26:futuresight"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.trebor.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "trebor_croaquake",
+      "variant": "level_up",
+      "result": "croaquake",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 45
+        }
+      ]
+    }
+  ]
+}

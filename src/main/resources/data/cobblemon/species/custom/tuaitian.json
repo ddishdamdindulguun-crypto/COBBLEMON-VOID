@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Tuaitian",
+  "nationalPokedexNumber": 1033,
+  "primaryType": "ground",
+  "secondaryType": "fairy",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 90,
+    "attack": 110,
+    "defence": 115,
+    "special_attack": 105,
+    "special_defence": 125,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "sandveil",
+    "h:sandforce"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:mudslap",
+    "8:dig",
+    "11:earthpower",
+    "14:earthquake",
+    "17:fairywind",
+    "20:dazzlinggleam",
+    "23:moonblast",
+    "26:playrough"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.tuaitian.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}
