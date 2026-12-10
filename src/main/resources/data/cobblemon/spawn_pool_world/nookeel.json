@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "nookeel-1",
+      "pokemon": "nookeel",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "common",
+      "level": "5-25",
+      "weight": 10.0,
+      "condition": {
+        "biomes": [
+          "#cobblemon:is_deep_ocean",
+          "#cobblemon:is_ocean"
+        ]
+      }
+    }
+  ]
+}

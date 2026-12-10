@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "glimergate-1",
+      "pokemon": "glimergate",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "level": "35-55",
+      "weight": 10.0,
+      "condition": {
+        "biomes": [
+          "#minecraft:is_overworld"
+        ],
+        "canSeeSky": false
+      }
+    }
+  ]
+}

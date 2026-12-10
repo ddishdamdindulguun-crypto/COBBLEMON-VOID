@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "nosfatot-1",
+      "pokemon": "nosfatot",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "ultra-rare",
+      "level": "50-70",
+      "weight": 4.0,
+      "condition": {
+        "biomes": [
+          "#minecraft:is_overworld"
+        ],
+        "canSeeSky": false
+      }
+    }
+  ]
+}
