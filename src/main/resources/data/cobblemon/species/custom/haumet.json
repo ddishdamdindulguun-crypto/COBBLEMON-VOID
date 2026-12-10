@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Haumet",
+  "nationalPokedexNumber": 1354,
+  "primaryType": "cosmic",
+  "secondaryType": "rock",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 584,
+  "baseStats": {
+    "hp": 65,
+    "attack": 45,
+    "defence": 95,
+    "special_attack": 85,
+    "special_defence": 90,
+    "speed": 40
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 123,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "levitate",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:confusion",
+    "20:psybeam",
+    "23:powergem",
+    "26:moonblast",
+    "29:rockthrow",
+    "32:rockslide",
+    "35:powergem",
+    "38:stoneedge"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.haumet.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "haumet_gengalaxy",
+      "variant": "level_up",
+      "result": "gengalaxy",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 52
+        }
+      ]
+    }
+  ],
+  "preEvolution": "ghastroid"
+}

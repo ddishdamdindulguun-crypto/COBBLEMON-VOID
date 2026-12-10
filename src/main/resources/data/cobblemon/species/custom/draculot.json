@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Draculot",
+  "nationalPokedexNumber": 1132,
+  "primaryType": "dark",
+  "secondaryType": "flying",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 60,
+    "attack": 115,
+    "defence": 50,
+    "special_attack": 55,
+    "special_defence": 60,
+    "speed": 140
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "pressure",
+    "h:moxie"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:bite",
+    "20:crunch",
+    "23:nightslash",
+    "26:darkpulse",
+    "29:gust",
+    "32:wingattack",
+    "35:airslash",
+    "38:hurricane"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.draculot.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "vampec"
+}

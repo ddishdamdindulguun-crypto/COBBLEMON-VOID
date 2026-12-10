@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Galelidea",
+  "nationalPokedexNumber": 1403,
+  "primaryType": "fire",
+  "secondaryType": "cosmic",
+  "maleRatio": 0.5,
+  "height": 19,
+  "weight": 716,
+  "baseStats": {
+    "hp": 75,
+    "attack": 85,
+    "defence": 75,
+    "special_attack": 130,
+    "special_defence": 85,
+    "speed": 80
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 155,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "blaze",
+    "h:flashfire"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:ember",
+    "32:flamewheel",
+    "35:flamethrower",
+    "38:fireblast",
+    "41:confusion",
+    "44:psybeam",
+    "47:powergem",
+    "50:moonblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.galelidea.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "warrpen"
+}

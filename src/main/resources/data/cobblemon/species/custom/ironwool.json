@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Iron Wool",
+  "nationalPokedexNumber": 1063,
+  "primaryType": "electric",
+  "secondaryType": "dragon",
+  "maleRatio": 0.5,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 80,
+    "attack": 125,
+    "defence": 60,
+    "special_attack": 130,
+    "special_defence": 85,
+    "speed": 120
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "static",
+    "h:lightningrod"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:thundershock",
+    "8:spark",
+    "11:thunderbolt",
+    "14:thunder",
+    "17:dragonbreath",
+    "20:dragonclaw",
+    "23:dragonpulse",
+    "26:outrage"
+  ],
+  "labels": [
+    "custom",
+    "paradox"
+  ],
+  "pokedex": [
+    "cobblemon.species.ironwool.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

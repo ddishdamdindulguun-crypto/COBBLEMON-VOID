@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Gleeruption",
+  "nationalPokedexNumber": 1279,
+  "primaryType": "fire",
+  "secondaryType": "dark",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 60,
+    "attack": 95,
+    "defence": 55,
+    "special_attack": 105,
+    "special_defence": 65,
+    "speed": 100
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "blaze",
+    "h:flashfire"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:ember",
+    "20:flamewheel",
+    "23:flamethrower",
+    "26:fireblast",
+    "29:bite",
+    "32:crunch",
+    "35:nightslash",
+    "38:darkpulse"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.gleeruption.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "pymood"
+}

@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Jagment",
+  "nationalPokedexNumber": 1347,
+  "primaryType": "ground",
+  "secondaryType": "rock",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 55,
+    "attack": 80,
+    "defence": 105,
+    "special_attack": 80,
+    "special_defence": 60,
+    "speed": 20
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sandveil",
+    "h:sandforce"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:mudslap",
+    "8:dig",
+    "11:earthpower",
+    "14:earthquake",
+    "17:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.jagment.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "jagment_cragment",
+      "variant": "level_up",
+      "result": "cragment",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 24
+        }
+      ]
+    }
+  ]
+}

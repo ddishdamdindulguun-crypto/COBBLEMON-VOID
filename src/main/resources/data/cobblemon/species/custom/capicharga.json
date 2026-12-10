@@ -1,0 +1,72 @@
+{
+  "implemented": true,
+  "name": "Capicharga",
+  "nationalPokedexNumber": 1185,
+  "primaryType": "ice",
+  "secondaryType": "electric",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 55,
+    "attack": 50,
+    "defence": 65,
+    "special_attack": 75,
+    "special_defence": 70,
+    "speed": 85
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "snowcloak",
+    "h:icebody"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:icywind",
+    "20:iceshard",
+    "23:icebeam",
+    "26:blizzard",
+    "29:thundershock",
+    "32:spark",
+    "35:thunderbolt",
+    "38:thunder"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.capicharga.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "capicharga_capibarron",
+      "variant": "item_interact",
+      "result": "capibarron",
+      "requiredContext": "cobblemon:ice_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    }
+  ],
+  "preEvolution": "capikid"
+}

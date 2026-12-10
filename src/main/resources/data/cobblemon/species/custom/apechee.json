@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Apechee",
+  "nationalPokedexNumber": 1433,
+  "primaryType": "dark",
+  "secondaryType": "ghost",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 584,
+  "baseStats": {
+    "hp": 60,
+    "attack": 80,
+    "defence": 60,
+    "special_attack": 70,
+    "special_defence": 60,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 123,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "pressure",
+    "h:moxie"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:bite",
+    "20:crunch",
+    "23:nightslash",
+    "26:darkpulse",
+    "29:lick",
+    "32:shadowsneak",
+    "35:shadowball",
+    "38:hex"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.apechee.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "apechee_ghoulrila",
+      "variant": "level_up",
+      "result": "ghoulrila",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 36
+        }
+      ]
+    }
+  ],
+  "preEvolution": "aperishun"
+}

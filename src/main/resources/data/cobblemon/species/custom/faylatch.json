@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Faylatch",
+  "nationalPokedexNumber": 1267,
+  "primaryType": "steel",
+  "secondaryType": "fairy",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 60,
+    "attack": 70,
+    "defence": 95,
+    "special_attack": 50,
+    "special_defence": 100,
+    "speed": 25
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "clearbody",
+    "h:heavymetal"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:metalclaw",
+    "20:ironhead",
+    "23:flashcannon",
+    "26:heavyslam",
+    "29:fairywind",
+    "32:dazzlinggleam",
+    "35:moonblast",
+    "38:playrough"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.faylatch.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "faylatch_glimergate",
+      "variant": "level_up",
+      "result": "glimergate",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 41
+        }
+      ]
+    }
+  ],
+  "preEvolution": "brambit"
+}

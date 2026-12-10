@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Kodinaut",
+  "nationalPokedexNumber": 1409,
+  "primaryType": "water",
+  "secondaryType": "normal",
+  "maleRatio": 0.5,
+  "height": 19,
+  "weight": 716,
+  "baseStats": {
+    "hp": 120,
+    "attack": 65,
+    "defence": 95,
+    "special_attack": 90,
+    "special_defence": 80,
+    "speed": 80
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 155,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "torrent",
+    "h:raindish"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:watergun",
+    "32:bubblebeam",
+    "35:surf",
+    "38:hydropump",
+    "41:tackle",
+    "44:quickattack",
+    "47:bodyslam",
+    "50:slam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.kodinaut.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "popnaut"
+}

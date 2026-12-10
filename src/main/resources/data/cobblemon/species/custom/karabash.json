@@ -1,0 +1,56 @@
+{
+  "implemented": true,
+  "name": "Karabash",
+  "nationalPokedexNumber": 1385,
+  "primaryType": "dark",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 602,
+  "baseStats": {
+    "hp": 55,
+    "attack": 100,
+    "defence": 50,
+    "special_attack": 75,
+    "special_defence": 55,
+    "speed": 100
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 127,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "pressure",
+    "h:moxie"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bite",
+    "8:crunch",
+    "11:nightslash",
+    "14:darkpulse"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.karabash.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

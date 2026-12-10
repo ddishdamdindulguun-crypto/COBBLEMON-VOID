@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Exogross",
+  "nationalPokedexNumber": 1364,
+  "primaryType": "water",
+  "secondaryType": "bug",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 680,
+  "baseStats": {
+    "hp": 90,
+    "attack": 70,
+    "defence": 105,
+    "special_attack": 70,
+    "special_defence": 95,
+    "speed": 70
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 147,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "torrent",
+    "h:raindish"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:watergun",
+    "32:bubblebeam",
+    "35:surf",
+    "38:hydropump",
+    "41:bugbite",
+    "44:signalbeam",
+    "47:xscissor",
+    "50:megahorn"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.exogross.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "metacean"
+}

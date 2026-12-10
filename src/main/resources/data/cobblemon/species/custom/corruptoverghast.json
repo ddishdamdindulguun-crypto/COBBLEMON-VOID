@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Corrupt Overghast",
+  "nationalPokedexNumber": 1431,
+  "primaryType": "electric",
+  "secondaryType": "cosmic",
+  "maleRatio": 0.5,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 70,
+    "attack": 75,
+    "defence": 65,
+    "special_attack": 165,
+    "special_defence": 80,
+    "speed": 145
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "static",
+    "h:lightningrod"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:thundershock",
+    "8:spark",
+    "11:thunderbolt",
+    "14:thunder",
+    "17:confusion",
+    "20:psybeam",
+    "23:powergem",
+    "26:moonblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.corruptoverghast.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

@@ -1,0 +1,70 @@
+{
+  "implemented": true,
+  "name": "Cocomb",
+  "nationalPokedexNumber": 1226,
+  "primaryType": "bug",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 440,
+  "baseStats": {
+    "hp": 35,
+    "attack": 50,
+    "defence": 65,
+    "special_attack": 40,
+    "special_defence": 50,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 88,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "swarm",
+    "h:compoundeyes"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bugbite",
+    "8:signalbeam",
+    "11:xscissor",
+    "14:megahorn"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.cocomb.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "cocomb_polechute",
+      "variant": "level_up",
+      "result": "polechute",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 11
+        }
+      ]
+    }
+  ]
+}

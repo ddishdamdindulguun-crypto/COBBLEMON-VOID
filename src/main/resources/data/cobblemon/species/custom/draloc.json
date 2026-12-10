@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Draloc",
+  "nationalPokedexNumber": 1236,
+  "primaryType": "dragon",
+  "secondaryType": "fairy",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 60,
+    "attack": 85,
+    "defence": 55,
+    "special_attack": 125,
+    "special_defence": 90,
+    "speed": 65
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "dragon"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "marvelscale",
+    "h:multiscale"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:dragonbreath",
+    "20:dragonclaw",
+    "23:dragonpulse",
+    "26:outrage",
+    "29:fairywind",
+    "32:dazzlinggleam",
+    "35:moonblast",
+    "38:playrough"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.draloc.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "wizelp"
+}

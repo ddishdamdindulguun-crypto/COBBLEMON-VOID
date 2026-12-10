@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Grizlawn",
+  "nationalPokedexNumber": 1139,
+  "primaryType": "grass",
+  "secondaryType": "normal",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 120,
+    "attack": 85,
+    "defence": 70,
+    "special_attack": 85,
+    "special_defence": 65,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "overgrow",
+    "h:chlorophyll"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:vinewhip",
+    "32:razorleaf",
+    "35:energyball",
+    "38:solarbeam",
+    "41:tackle",
+    "44:quickattack",
+    "47:bodyslam",
+    "50:slam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.grizlawn.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "furliage"
+}

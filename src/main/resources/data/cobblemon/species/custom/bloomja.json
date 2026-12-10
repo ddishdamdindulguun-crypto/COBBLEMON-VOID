@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Bloomja",
+  "nationalPokedexNumber": 1105,
+  "primaryType": "poison",
+  "secondaryType": "grass",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 65,
+    "attack": 70,
+    "defence": 60,
+    "special_attack": 70,
+    "special_defence": 85,
+    "speed": 50
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "amorphous"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "poisonpoint",
+    "h:poisontouch"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:poisonsting",
+    "20:sludge",
+    "23:sludgebomb",
+    "26:gunkshot",
+    "29:vinewhip",
+    "32:razorleaf",
+    "35:energyball",
+    "38:solarbeam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.bloomja.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "bloomja_shrubnobi",
+      "variant": "level_up",
+      "result": "shrubnobi",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 37
+        }
+      ]
+    }
+  ],
+  "preEvolution": "zenly"
+}

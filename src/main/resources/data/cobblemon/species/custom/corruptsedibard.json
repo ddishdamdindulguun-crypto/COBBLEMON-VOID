@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Corrupt Sedibard",
+  "nationalPokedexNumber": 1315,
+  "primaryType": "cosmic",
+  "secondaryType": "normal",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 85,
+    "attack": 70,
+    "defence": 55,
+    "special_attack": 80,
+    "special_defence": 60,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "corruptedpuppet",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:powergem",
+    "14:moonblast",
+    "17:tackle",
+    "20:quickattack",
+    "23:bodyslam",
+    "26:slam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.corruptsedibard.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

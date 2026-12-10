@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Carvgoyle",
+  "nationalPokedexNumber": 1057,
+  "primaryType": "rock",
+  "secondaryType": "dragon",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 95,
+    "attack": 135,
+    "defence": 120,
+    "special_attack": 125,
+    "special_defence": 65,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:dragonbreath",
+    "20:dragonclaw",
+    "23:dragonpulse",
+    "26:outrage"
+  ],
+  "labels": [
+    "custom",
+    "mythical"
+  ],
+  "pokedex": [
+    "cobblemon.species.carvgoyle.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

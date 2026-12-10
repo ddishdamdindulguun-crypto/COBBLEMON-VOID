@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Grantula",
+  "nationalPokedexNumber": 1129,
+  "primaryType": "bug",
+  "secondaryType": "fairy",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 85,
+    "attack": 75,
+    "defence": 70,
+    "special_attack": 60,
+    "special_defence": 105,
+    "speed": 85
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "swarm",
+    "h:compoundeyes"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:bugbite",
+    "20:signalbeam",
+    "23:xscissor",
+    "26:megahorn",
+    "29:fairywind",
+    "32:dazzlinggleam",
+    "35:moonblast",
+    "38:playrough"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.grantula.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "yarnsect"
+}

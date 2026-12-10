@@ -1,0 +1,56 @@
+{
+  "implemented": true,
+  "name": "Gygantamax Sedimite",
+  "nationalPokedexNumber": 1301,
+  "primaryType": "water",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 80,
+    "attack": 50,
+    "defence": 80,
+    "special_attack": 60,
+    "special_defence": 90,
+    "speed": 50
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "torrent",
+    "h:raindish"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:watergun",
+    "8:bubblebeam",
+    "11:surf",
+    "14:hydropump"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.gygantamaxsedimite.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}
