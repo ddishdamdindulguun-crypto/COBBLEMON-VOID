@@ -16,7 +16,8 @@
       "weight": 10.0,
       "condition": {
         "biomes": [
-          "#cobblemon:is_plains"
+          "#cobblemon:is_plains",
+          "cobblemon_void:cosmic_wastes"
         ]
       }
     }
