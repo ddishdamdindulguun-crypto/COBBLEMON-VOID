@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Ampzee",
+  "nationalPokedexNumber": 1424,
+  "primaryType": "electric",
+  "secondaryType": "fighting",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 440,
+  "baseStats": {
+    "hp": 35,
+    "attack": 50,
+    "defence": 45,
+    "special_attack": 55,
+    "special_defence": 45,
+    "speed": 70
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 88,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "static",
+    "h:lightningrod"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:thundershock",
+    "8:spark",
+    "11:thunderbolt",
+    "14:thunder",
+    "17:karatechop",
+    "20:brickbreak",
+    "23:drainpunch",
+    "26:closecombat"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.ampzee.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "ampzee_voltape",
+      "variant": "level_up",
+      "result": "voltape",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 17
+        }
+      ]
+    }
+  ]
+}

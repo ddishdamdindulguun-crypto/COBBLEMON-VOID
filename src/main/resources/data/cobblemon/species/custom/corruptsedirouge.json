@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Corrupt Sedirouge",
+  "nationalPokedexNumber": 1307,
+  "primaryType": "cosmic",
+  "secondaryType": "dark",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 50,
+    "attack": 60,
+    "defence": 55,
+    "special_attack": 80,
+    "special_defence": 70,
+    "speed": 95
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "corruptedconstraint",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:powergem",
+    "14:moonblast",
+    "17:bite",
+    "20:crunch",
+    "23:nightslash",
+    "26:darkpulse"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.corruptsedirouge.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

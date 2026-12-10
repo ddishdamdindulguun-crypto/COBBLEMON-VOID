@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Hammer Form Crunching Jaw",
+  "nationalPokedexNumber": 1071,
+  "primaryType": "rock",
+  "secondaryType": "fighting",
+  "maleRatio": 0.5,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 80,
+    "attack": 130,
+    "defence": 145,
+    "special_attack": 105,
+    "special_defence": 85,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:karatechop",
+    "20:brickbreak",
+    "23:drainpunch",
+    "26:closecombat"
+  ],
+  "labels": [
+    "custom",
+    "paradox"
+  ],
+  "pokedex": [
+    "cobblemon.species.hammerformcrunchingjaw.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

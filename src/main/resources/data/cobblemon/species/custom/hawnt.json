@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Hawnt",
+  "nationalPokedexNumber": 1178,
+  "primaryType": "flying",
+  "secondaryType": "ghost",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 45,
+    "attack": 65,
+    "defence": 40,
+    "special_attack": 80,
+    "special_defence": 60,
+    "speed": 110
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "keeneye",
+    "h:tangledfeet"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:gust",
+    "8:wingattack",
+    "11:airslash",
+    "14:hurricane",
+    "17:lick",
+    "20:shadowsneak",
+    "23:shadowball",
+    "26:hex"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.hawnt.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "hawnt_surrowl",
+      "variant": "level_up",
+      "result": "surrowl",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 37
+        }
+      ]
+    }
+  ]
+}

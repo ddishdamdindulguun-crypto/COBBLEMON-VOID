@@ -1,0 +1,57 @@
+{
+  "implemented": true,
+  "name": "Fenrore",
+  "nationalPokedexNumber": 1042,
+  "primaryType": "fighting",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 105,
+    "attack": 140,
+    "defence": 95,
+    "special_attack": 70,
+    "special_defence": 105,
+    "speed": 85
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "guts",
+    "h:innerfocus"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:karatechop",
+    "8:brickbreak",
+    "11:drainpunch",
+    "14:closecombat"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.fenrore.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

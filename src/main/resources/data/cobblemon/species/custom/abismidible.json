@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Abismidible",
+  "nationalPokedexNumber": 1171,
+  "primaryType": "ice",
+  "secondaryType": "fire",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 45,
+    "attack": 55,
+    "defence": 65,
+    "special_attack": 125,
+    "special_defence": 70,
+    "speed": 50
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "snowcloak",
+    "h:icebody"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:icywind",
+    "8:iceshard",
+    "11:icebeam",
+    "14:blizzard",
+    "17:ember",
+    "20:flamewheel",
+    "23:flamethrower",
+    "26:fireblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.abismidible.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

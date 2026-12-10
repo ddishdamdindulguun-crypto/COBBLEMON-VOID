@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Ceratot",
+  "nationalPokedexNumber": 1437,
+  "primaryType": "rock",
+  "secondaryType": "fire",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 584,
+  "baseStats": {
+    "hp": 55,
+    "attack": 65,
+    "defence": 100,
+    "special_attack": 95,
+    "special_defence": 60,
+    "speed": 45
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 123,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:ember",
+    "20:flamewheel",
+    "23:flamethrower",
+    "26:fireblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.ceratot.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "ceratot_searaptops",
+      "variant": "level_up",
+      "result": "searaptops",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 36
+        }
+      ]
+    }
+  ]
+}

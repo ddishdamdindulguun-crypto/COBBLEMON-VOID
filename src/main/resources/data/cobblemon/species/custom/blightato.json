@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Blightato",
+  "nationalPokedexNumber": 1272,
+  "primaryType": "grass",
+  "secondaryType": "ground",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 75,
+    "attack": 75,
+    "defence": 105,
+    "special_attack": 110,
+    "special_defence": 80,
+    "speed": 35
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "blightbreath",
+    "h:chlorophyll"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:vinewhip",
+    "32:razorleaf",
+    "35:energyball",
+    "38:solarbeam",
+    "41:mudslap",
+    "44:dig",
+    "47:earthpower",
+    "50:earthquake"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.blightato.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "rotato"
+}

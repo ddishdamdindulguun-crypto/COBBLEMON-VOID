@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Gengalaxy",
+  "nationalPokedexNumber": 1355,
+  "primaryType": "cosmic",
+  "secondaryType": "rock",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 680,
+  "baseStats": {
+    "hp": 65,
+    "attack": 55,
+    "defence": 130,
+    "special_attack": 80,
+    "special_defence": 110,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 147,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "levitate",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:confusion",
+    "32:psybeam",
+    "35:powergem",
+    "38:moonblast",
+    "41:rockthrow",
+    "44:rockslide",
+    "47:powergem",
+    "50:stoneedge"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.gengalaxy.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "haumet"
+}

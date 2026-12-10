@@ -1,0 +1,70 @@
+{
+  "implemented": true,
+  "name": "Flarret",
+  "nationalPokedexNumber": 1401,
+  "primaryType": "fire",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 461,
+  "baseStats": {
+    "hp": 55,
+    "attack": 45,
+    "defence": 35,
+    "special_attack": 68,
+    "special_defence": 55,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 93,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "blaze",
+    "h:flashfire"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:ember",
+    "8:flamewheel",
+    "11:flamethrower",
+    "14:fireblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.flarret.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "flarret_warrpen",
+      "variant": "level_up",
+      "result": "warrpen",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 18
+        }
+      ]
+    }
+  ]
+}

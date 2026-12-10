@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Elefun",
+  "nationalPokedexNumber": 1151,
+  "primaryType": "fairy",
+  "secondaryType": "water",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 80,
+    "attack": 45,
+    "defence": 60,
+    "special_attack": 70,
+    "special_defence": 95,
+    "speed": 50
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "fairy"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "cutecharm",
+    "h:pixilate"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:fairywind",
+    "8:dazzlinggleam",
+    "11:moonblast",
+    "14:playrough",
+    "17:watergun",
+    "20:bubblebeam",
+    "23:surf",
+    "26:hydropump"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.elefun.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "elefun_perforphant",
+      "variant": "level_up",
+      "result": "perforphant",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 26
+        }
+      ]
+    }
+  ]
+}

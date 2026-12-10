@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Corrupted Camalanche",
+  "nationalPokedexNumber": 1029,
+  "primaryType": "cosmic",
+  "secondaryType": "rock",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 85,
+    "attack": 85,
+    "defence": 140,
+    "special_attack": 120,
+    "special_defence": 125,
+    "speed": 45
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "levitate",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:powergem",
+    "14:moonblast",
+    "17:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.corruptedcamalanche.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

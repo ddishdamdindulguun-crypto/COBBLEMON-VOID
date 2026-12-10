@@ -1,0 +1,63 @@
+{
+  "implemented": true,
+  "name": "Nebulice",
+  "nationalPokedexNumber": 1052,
+  "primaryType": "ice",
+  "secondaryType": "cosmic",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 70,
+    "attack": 85,
+    "defence": 80,
+    "special_attack": 140,
+    "special_defence": 135,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "snowcloak",
+    "h:icebody"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:icywind",
+    "8:iceshard",
+    "11:icebeam",
+    "14:blizzard",
+    "17:confusion",
+    "20:psybeam",
+    "23:powergem",
+    "26:moonblast",
+    "30:frozenworld"
+  ],
+  "labels": [
+    "custom",
+    "mythical"
+  ],
+  "pokedex": [
+    "cobblemon.species.nebulice.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

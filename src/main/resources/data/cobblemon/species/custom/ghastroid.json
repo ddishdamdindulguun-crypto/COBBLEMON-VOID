@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Ghastroid",
+  "nationalPokedexNumber": 1353,
+  "primaryType": "cosmic",
+  "secondaryType": "rock",
+  "maleRatio": 0.5,
+  "height": 14,
+  "weight": 476,
+  "baseStats": {
+    "hp": 35,
+    "attack": 50,
+    "defence": 85,
+    "special_attack": 65,
+    "special_defence": 65,
+    "speed": 30
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 97,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "levitate",
+    "h:magicguard"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:powergem",
+    "14:moonblast",
+    "17:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.ghastroid.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "ghastroid_haumet",
+      "variant": "level_up",
+      "result": "haumet",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 25
+        }
+      ]
+    }
+  ]
+}

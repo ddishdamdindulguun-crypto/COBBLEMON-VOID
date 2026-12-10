@@ -1,0 +1,63 @@
+{
+  "implemented": true,
+  "name": "Hagard",
+  "nationalPokedexNumber": 1255,
+  "primaryType": "fairy",
+  "secondaryType": "poison",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 60,
+    "attack": 75,
+    "defence": 80,
+    "special_attack": 90,
+    "special_defence": 100,
+    "speed": 75
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "fairy"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "cutecharm",
+    "h:pixilate"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:fairywind",
+    "20:dazzlinggleam",
+    "23:moonblast",
+    "26:playrough",
+    "29:poisonsting",
+    "32:sludge",
+    "35:sludgebomb",
+    "38:gunkshot",
+    "30:potionprowess"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.hagard.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "spritual"
+}

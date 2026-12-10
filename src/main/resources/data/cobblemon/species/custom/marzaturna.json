@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Marzaturna",
+  "nationalPokedexNumber": 1038,
+  "primaryType": "dragon",
+  "secondaryType": "ghost",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 70,
+    "attack": 95,
+    "defence": 95,
+    "special_attack": 145,
+    "special_defence": 75,
+    "speed": 120
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "marvelscale",
+    "h:multiscale"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:dragonbreath",
+    "8:dragonclaw",
+    "11:dragonpulse",
+    "14:outrage",
+    "17:lick",
+    "20:shadowsneak",
+    "23:shadowball",
+    "26:hex"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.marzaturna.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}
