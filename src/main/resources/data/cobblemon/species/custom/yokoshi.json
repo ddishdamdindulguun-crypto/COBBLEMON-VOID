@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Yokoshi",
+  "nationalPokedexNumber": 1141,
+  "primaryType": "water",
+  "secondaryType": "fighting",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 80,
+    "attack": 75,
+    "defence": 75,
+    "special_attack": 85,
+    "special_defence": 85,
+    "speed": 80
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "dohyo"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:watergun",
+    "20:bubblebeam",
+    "23:surf",
+    "26:hydropump",
+    "29:karatechop",
+    "32:brickbreak",
+    "35:drainpunch",
+    "38:closecombat"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.yokoshi.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "whalashi"
+}

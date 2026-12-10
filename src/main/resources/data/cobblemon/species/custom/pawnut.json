@@ -49,7 +49,7 @@
     "tm:workup",
     "tm:protect",
     "tm:rest",
-    "egg:wormseed",
+    "egg:worryseed",
     "egg:powerwhip"
   ],
   "labels": [

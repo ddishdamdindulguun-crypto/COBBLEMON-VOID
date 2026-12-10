@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Orcade",
+  "nationalPokedexNumber": 1037,
+  "primaryType": "dark",
+  "secondaryType": "fighting",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 60,
+    "attack": 160,
+    "defence": 100,
+    "special_attack": 95,
+    "special_defence": 75,
+    "speed": 110
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "pressure",
+    "h:moxie"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bite",
+    "8:crunch",
+    "11:nightslash",
+    "14:darkpulse",
+    "17:karatechop",
+    "20:brickbreak",
+    "23:drainpunch",
+    "26:closecombat"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.orcade.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

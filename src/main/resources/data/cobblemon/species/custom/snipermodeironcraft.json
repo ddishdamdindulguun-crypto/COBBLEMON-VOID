@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Sniper Mode Iron Craft",
+  "nationalPokedexNumber": 1078,
+  "primaryType": "rock",
+  "secondaryType": "ghost",
+  "maleRatio": 0.5,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 105,
+    "attack": 80,
+    "defence": 110,
+    "special_attack": 135,
+    "special_defence": 85,
+    "speed": 85
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:lick",
+    "20:shadowsneak",
+    "23:shadowball",
+    "26:hex"
+  ],
+  "labels": [
+    "custom",
+    "paradox"
+  ],
+  "pokedex": [
+    "cobblemon.species.snipermodeironcraft.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

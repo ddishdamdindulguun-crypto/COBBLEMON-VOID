@@ -1,0 +1,71 @@
+{
+  "implemented": true,
+  "name": "Petitour",
+  "nationalPokedexNumber": 1274,
+  "primaryType": "bug",
+  "secondaryType": "electric",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 60,
+    "attack": 70,
+    "defence": 55,
+    "special_attack": 70,
+    "special_defence": 45,
+    "speed": 100
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "chargeholder",
+    "h:compoundeyes"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bugbite",
+    "8:signalbeam",
+    "11:xscissor",
+    "14:megahorn",
+    "17:thundershock",
+    "20:spark",
+    "23:thunderbolt",
+    "26:thunder"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.petitour.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "petitour_voltiguer",
+      "variant": "item_interact",
+      "result": "voltiguer",
+      "requiredContext": "cobblemon:thunder_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Pymengo",
+  "nationalPokedexNumber": 1148,
+  "primaryType": "fairy",
+  "secondaryType": "fire",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 85,
+    "attack": 65,
+    "defence": 50,
+    "special_attack": 95,
+    "special_defence": 100,
+    "speed": 85
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "fairy"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "cutecharm",
+    "h:pixilate"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:fairywind",
+    "20:dazzlinggleam",
+    "23:moonblast",
+    "26:playrough",
+    "29:ember",
+    "32:flamewheel",
+    "35:flamethrower",
+    "38:fireblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.pymengo.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "fuemigo"
+}

@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Paptoid",
+  "nationalPokedexNumber": 1207,
+  "primaryType": "bug",
+  "secondaryType": "dragon",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 45,
+    "attack": 95,
+    "defence": 60,
+    "special_attack": 75,
+    "special_defence": 45,
+    "speed": 80
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "bug"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "swarm",
+    "h:compoundeyes"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bugbite",
+    "8:signalbeam",
+    "11:xscissor",
+    "14:megahorn",
+    "17:dragonbreath",
+    "20:dragonclaw",
+    "23:dragonpulse",
+    "26:outrage"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.paptoid.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

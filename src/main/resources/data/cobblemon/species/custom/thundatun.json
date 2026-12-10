@@ -1,0 +1,57 @@
+{
+  "implemented": true,
+  "name": "Thundatun",
+  "nationalPokedexNumber": 1395,
+  "primaryType": "electric",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 680,
+  "baseStats": {
+    "hp": 75,
+    "attack": 65,
+    "defence": 60,
+    "special_attack": 125,
+    "special_defence": 75,
+    "speed": 100
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 147,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "static",
+    "h:lightningrod"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:thundershock",
+    "32:spark",
+    "35:thunderbolt",
+    "38:thunder"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.thundatun.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "thundatuff"
+}

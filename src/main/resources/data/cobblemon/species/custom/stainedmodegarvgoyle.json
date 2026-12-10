@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Stained Mode Garvgoyle",
+  "nationalPokedexNumber": 1058,
+  "primaryType": "rock",
+  "secondaryType": "dark",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 105,
+    "attack": 135,
+    "defence": 120,
+    "special_attack": 85,
+    "special_defence": 75,
+    "speed": 80
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:bite",
+    "20:crunch",
+    "23:nightslash",
+    "26:darkpulse"
+  ],
+  "labels": [
+    "custom",
+    "mythical"
+  ],
+  "pokedex": [
+    "cobblemon.species.stainedmodegarvgoyle.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

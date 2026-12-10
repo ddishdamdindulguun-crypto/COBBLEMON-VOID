@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Sedithyst",
+  "nationalPokedexNumber": 1336,
+  "primaryType": "rock",
+  "secondaryType": "poison",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 65,
+    "attack": 90,
+    "defence": 110,
+    "special_attack": 65,
+    "special_defence": 100,
+    "speed": 50
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sedinfection",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge",
+    "29:poisonsting",
+    "32:sludge",
+    "35:sludgebomb",
+    "38:gunkshot"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.sedithyst.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "corruptsedimite"
+}

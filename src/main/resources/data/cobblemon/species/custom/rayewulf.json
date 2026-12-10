@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Rayewulf",
+  "nationalPokedexNumber": 1421,
+  "primaryType": "dark",
+  "secondaryType": "cosmic",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 584,
+  "baseStats": {
+    "hp": 35,
+    "attack": 80,
+    "defence": 40,
+    "special_attack": 105,
+    "special_defence": 70,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 123,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "pressure",
+    "h:moxie"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:bite",
+    "20:crunch",
+    "23:nightslash",
+    "26:darkpulse",
+    "29:confusion",
+    "32:psybeam",
+    "35:powergem",
+    "38:moonblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.rayewulf.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "rayewulf_magnewul",
+      "variant": "level_up",
+      "result": "magnewul",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 52
+        }
+      ]
+    }
+  ],
+  "preEvolution": "pupauri"
+}

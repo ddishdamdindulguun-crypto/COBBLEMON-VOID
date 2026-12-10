@@ -1,0 +1,58 @@
+{
+  "implemented": true,
+  "name": "Sedipebble",
+  "nationalPokedexNumber": 1342,
+  "primaryType": "rock",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 85,
+    "attack": 65,
+    "defence": 145,
+    "special_attack": 75,
+    "special_defence": 75,
+    "speed": 35
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge",
+    "30:sediform"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.sedipebble.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "corruptsedimite"
+}

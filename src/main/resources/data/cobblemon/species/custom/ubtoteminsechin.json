@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Ub-Totem-Insechin",
+  "nationalPokedexNumber": 1396,
+  "primaryType": "bug",
+  "secondaryType": "psychic",
+  "maleRatio": -1,
+  "height": 20,
+  "weight": 764,
+  "baseStats": {
+    "hp": 80,
+    "attack": 95,
+    "defence": 85,
+    "special_attack": 105,
+    "special_defence": 110,
+    "speed": 95
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 167,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "swarm",
+    "h:compoundeyes"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:bugbite",
+    "8:signalbeam",
+    "11:xscissor",
+    "14:megahorn",
+    "17:confusion",
+    "20:psybeam",
+    "23:psychic",
+    "26:futuresight"
+  ],
+  "labels": [
+    "custom",
+    "ultra_beast"
+  ],
+  "pokedex": [
+    "cobblemon.species.ubtoteminsechin.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

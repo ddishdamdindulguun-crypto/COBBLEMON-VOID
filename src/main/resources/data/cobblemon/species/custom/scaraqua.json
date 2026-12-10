@@ -1,0 +1,70 @@
+{
+  "implemented": true,
+  "name": "Scaraqua",
+  "nationalPokedexNumber": 1154,
+  "primaryType": "water",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 560,
+  "baseStats": {
+    "hp": 75,
+    "attack": 45,
+    "defence": 65,
+    "special_attack": 75,
+    "special_defence": 80,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 117,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "water_1"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "torrent",
+    "h:raindish"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:watergun",
+    "8:bubblebeam",
+    "11:surf",
+    "14:hydropump"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.scaraqua.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "scaraqua_hydrena",
+      "variant": "level_up",
+      "result": "hydrena",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 30
+        }
+      ]
+    }
+  ]
+}

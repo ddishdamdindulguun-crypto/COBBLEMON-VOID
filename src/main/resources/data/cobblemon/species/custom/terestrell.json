@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Terestrell",
+  "nationalPokedexNumber": 1143,
+  "primaryType": "steel",
+  "secondaryType": "cosmic",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 75,
+    "attack": 80,
+    "defence": 85,
+    "special_attack": 95,
+    "special_defence": 90,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "clearbody",
+    "h:heavymetal"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:metalclaw",
+    "20:ironhead",
+    "23:flashcannon",
+    "26:heavyslam",
+    "29:confusion",
+    "32:psybeam",
+    "35:powergem",
+    "38:moonblast"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.terestrell.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "shellfo"
+}

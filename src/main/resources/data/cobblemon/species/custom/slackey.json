@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Slackey",
+  "nationalPokedexNumber": 1229,
+  "primaryType": "fire",
+  "secondaryType": "dark",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 440,
+  "baseStats": {
+    "hp": 35,
+    "attack": 50,
+    "defence": 30,
+    "special_attack": 80,
+    "special_defence": 35,
+    "speed": 70
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 88,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "blaze",
+    "h:flashfire"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:ember",
+    "8:flamewheel",
+    "11:flamethrower",
+    "14:fireblast",
+    "17:bite",
+    "20:crunch",
+    "23:nightslash",
+    "26:darkpulse"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.slackey.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "slackey_serprentice",
+      "variant": "level_up",
+      "result": "serprentice",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 20
+        }
+      ]
+    }
+  ]
+}
