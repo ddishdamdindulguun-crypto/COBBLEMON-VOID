@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "corruptedcamalanche-1",
+      "pokemon": "corruptedcamalanche",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "ultra-rare",
+      "level": "50-70",
+      "weight": 4.0,
+      "condition": {
+        "biomes": [
+          "#cobblemon:is_mountain",
+          "cobblemon_void:cosmic_wastes"
+        ]
+      }
+    }
+  ]
+}

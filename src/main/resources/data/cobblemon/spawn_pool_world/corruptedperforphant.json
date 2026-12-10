@@ -1,0 +1,24 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "corruptedperforphant-1",
+      "pokemon": "corruptedperforphant",
+      "presets": [
+        "natural"
+      ],
+      "type": "pokemon",
+      "spawnablePositionType": "grounded",
+      "bucket": "uncommon",
+      "level": "5-25",
+      "weight": 10.0,
+      "condition": {
+        "biomes": [
+          "cobblemon_void:cosmic_wastes"
+        ]
+      }
+    }
+  ]
+}
