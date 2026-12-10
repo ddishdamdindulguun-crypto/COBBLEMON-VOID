@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Moaimon",
+  "nationalPokedexNumber": 1160,
+  "primaryType": "rock",
+  "secondaryType": "psychic",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 60,
+    "attack": 65,
+    "defence": 100,
+    "special_attack": 75,
+    "special_defence": 75,
+    "speed": 35
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:rockthrow",
+    "8:rockslide",
+    "11:powergem",
+    "14:stoneedge",
+    "17:confusion",
+    "20:psybeam",
+    "23:psychic",
+    "26:futuresight"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.moaimon.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

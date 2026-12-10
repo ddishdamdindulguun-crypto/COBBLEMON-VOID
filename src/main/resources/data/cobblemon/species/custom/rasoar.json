@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Rasoar",
+  "nationalPokedexNumber": 1222,
+  "primaryType": "normal",
+  "secondaryType": "flying",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 85,
+    "attack": 110,
+    "defence": 45,
+    "special_attack": 65,
+    "special_defence": 60,
+    "speed": 115
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "runaway",
+    "h:adaptability"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:tackle",
+    "20:quickattack",
+    "23:bodyslam",
+    "26:slam",
+    "29:hyperbeam",
+    "32:gust",
+    "35:wingattack",
+    "38:airslash"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.rasoar.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "racraft"
+}

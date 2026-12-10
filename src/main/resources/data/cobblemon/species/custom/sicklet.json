@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Sicklet",
+  "nationalPokedexNumber": 1190,
+  "primaryType": "flying",
+  "secondaryType": "normal",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 440,
+  "baseStats": {
+    "hp": 80,
+    "attack": 50,
+    "defence": 30,
+    "special_attack": 45,
+    "special_defence": 35,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 88,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "flying"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "keeneye",
+    "h:tangledfeet"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:gust",
+    "8:wingattack",
+    "11:airslash",
+    "14:hurricane",
+    "17:tackle",
+    "20:quickattack",
+    "23:bodyslam",
+    "26:slam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.sicklet.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "sicklet_buzzant",
+      "variant": "level_up",
+      "result": "buzzant",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 10
+        }
+      ]
+    }
+  ]
+}

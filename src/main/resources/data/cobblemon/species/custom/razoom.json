@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Razoom",
+  "nationalPokedexNumber": 1223,
+  "primaryType": "normal",
+  "secondaryType": "electric",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 90,
+    "attack": 80,
+    "defence": 50,
+    "special_attack": 60,
+    "special_defence": 50,
+    "speed": 80
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "runaway",
+    "h:adaptability"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:tackle",
+    "8:quickattack",
+    "11:bodyslam",
+    "14:slam",
+    "17:hyperbeam",
+    "20:thundershock",
+    "23:spark",
+    "26:thunderbolt"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.razoom.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

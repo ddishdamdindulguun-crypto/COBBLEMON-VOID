@@ -1,0 +1,75 @@
+{
+  "implemented": true,
+  "name": "Shrubcub",
+  "nationalPokedexNumber": 1137,
+  "primaryType": "grass",
+  "secondaryType": "normal",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 440,
+  "baseStats": {
+    "hp": 70,
+    "attack": 50,
+    "defence": 45,
+    "special_attack": 40,
+    "special_defence": 60,
+    "speed": 35
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 88,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "overgrow",
+    "h:chlorophyll"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:vinewhip",
+    "8:razorleaf",
+    "11:energyball",
+    "14:solarbeam",
+    "17:tackle",
+    "20:quickattack",
+    "23:bodyslam",
+    "26:slam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.shrubcub.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "shrubcub_furliage",
+      "variant": "level_up",
+      "result": "furliage",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        }
+      ]
+    }
+  ]
+}

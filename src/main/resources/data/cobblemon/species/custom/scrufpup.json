@@ -1,0 +1,70 @@
+{
+  "implemented": true,
+  "name": "Scrufpup",
+  "nationalPokedexNumber": 1398,
+  "primaryType": "grass",
+  "maleRatio": 0.5,
+  "height": 13,
+  "weight": 461,
+  "baseStats": {
+    "hp": 60,
+    "attack": 55,
+    "defence": 45,
+    "special_attack": 55,
+    "special_defence": 63,
+    "speed": 40
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 93,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "grass"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "overgrow",
+    "h:chlorophyll"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:vinewhip",
+    "8:razorleaf",
+    "11:energyball",
+    "14:solarbeam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.scrufpup.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "scrufpup_cyocotta",
+      "variant": "level_up",
+      "result": "cyocotta",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 17
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Shrubnobi",
+  "nationalPokedexNumber": 1106,
+  "primaryType": "poison",
+  "secondaryType": "grass",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 60,
+    "attack": 70,
+    "defence": 65,
+    "special_attack": 100,
+    "special_defence": 115,
+    "speed": 70
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "amorphous"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "poisonpoint",
+    "h:poisontouch"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:poisonsting",
+    "32:sludge",
+    "35:sludgebomb",
+    "38:gunkshot",
+    "41:vinewhip",
+    "44:razorleaf",
+    "47:energyball",
+    "50:solarbeam"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.shrubnobi.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "bloomja"
+}

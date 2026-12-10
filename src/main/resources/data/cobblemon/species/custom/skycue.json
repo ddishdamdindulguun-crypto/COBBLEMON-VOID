@@ -40,7 +40,8 @@
     "1:gust",
     "8:wingattack",
     "11:airslash",
-    "14:hurricane"
+    "14:hurricane",
+    "30:craniumcrash"
   ],
   "labels": [
     "custom"

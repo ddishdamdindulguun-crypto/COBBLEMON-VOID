@@ -1,0 +1,57 @@
+{
+  "implemented": true,
+  "name": "Sedimitey",
+  "nationalPokedexNumber": 1045,
+  "primaryType": "fairy",
+  "maleRatio": -1,
+  "height": 21,
+  "weight": 800,
+  "baseStats": {
+    "hp": 105,
+    "attack": 75,
+    "defence": 100,
+    "special_attack": 90,
+    "special_defence": 140,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 176,
+  "experienceGroup": "slow",
+  "catchRate": 3,
+  "eggCycles": 120,
+  "eggGroups": [
+    "undiscovered"
+  ],
+  "baseFriendship": 0,
+  "abilities": [
+    "cutecharm",
+    "h:pixilate"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:fairywind",
+    "8:dazzlinggleam",
+    "11:moonblast",
+    "14:playrough"
+  ],
+  "labels": [
+    "custom",
+    "legendary"
+  ],
+  "pokedex": [
+    "cobblemon.species.sedimitey.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

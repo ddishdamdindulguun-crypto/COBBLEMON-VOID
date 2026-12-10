@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Mystyak",
+  "nationalPokedexNumber": 1199,
+  "primaryType": "psychic",
+  "secondaryType": "fire",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 50,
+    "attack": 60,
+    "defence": 45,
+    "special_attack": 120,
+    "special_defence": 80,
+    "speed": 55
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "synchronize",
+    "h:telepathy"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:psychic",
+    "14:futuresight",
+    "17:ember",
+    "20:flamewheel",
+    "23:flamethrower",
+    "26:fireblast",
+    "30:attyak"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.mystyak.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

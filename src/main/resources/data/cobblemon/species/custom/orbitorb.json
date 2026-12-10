@@ -1,0 +1,76 @@
+{
+  "implemented": true,
+  "name": "Orbitorb",
+  "nationalPokedexNumber": 1418,
+  "primaryType": "steel",
+  "secondaryType": "psychic",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 584,
+  "baseStats": {
+    "hp": 55,
+    "attack": 70,
+    "defence": 70,
+    "special_attack": 105,
+    "special_defence": 90,
+    "speed": 30
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 123,
+  "experienceGroup": "slow",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "clearbody",
+    "h:heavymetal"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:metalclaw",
+    "20:ironhead",
+    "23:flashcannon",
+    "26:heavyslam",
+    "29:confusion",
+    "32:psybeam",
+    "35:psychic",
+    "38:futuresight"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.orbitorb.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [
+    {
+      "id": "orbitorb_telemetrite",
+      "variant": "level_up",
+      "result": "telemetrite",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 45
+        }
+      ]
+    }
+  ],
+  "preEvolution": "larvlite"
+}

@@ -45,7 +45,8 @@
     "29:poisonsting",
     "32:sludge",
     "35:sludgebomb",
-    "38:gunkshot"
+    "38:gunkshot",
+    "30:acidicdownpour"
   ],
   "labels": [
     "custom"

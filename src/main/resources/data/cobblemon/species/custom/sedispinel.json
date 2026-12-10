@@ -1,0 +1,63 @@
+{
+  "implemented": true,
+  "name": "Sedispinel",
+  "nationalPokedexNumber": 1341,
+  "primaryType": "rock",
+  "secondaryType": "dark",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 80,
+    "attack": 80,
+    "defence": 135,
+    "special_attack": 70,
+    "special_defence": 55,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sturdy",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge",
+    "29:bite",
+    "32:crunch",
+    "35:nightslash",
+    "38:darkpulse",
+    "30:sediset"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.sedispinel.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "corruptsedimite"
+}

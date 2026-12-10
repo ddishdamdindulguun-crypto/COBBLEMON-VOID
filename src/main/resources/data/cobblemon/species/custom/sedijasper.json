@@ -1,0 +1,62 @@
+{
+  "implemented": true,
+  "name": "Sedijasper",
+  "nationalPokedexNumber": 1340,
+  "primaryType": "rock",
+  "secondaryType": "fighting",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 50,
+    "attack": 85,
+    "defence": 150,
+    "special_attack": 75,
+    "special_defence": 60,
+    "speed": 60
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sedisolo",
+    "h:rockhead"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "13:rockthrow",
+    "20:rockslide",
+    "23:powergem",
+    "26:stoneedge",
+    "29:karatechop",
+    "32:brickbreak",
+    "35:drainpunch",
+    "38:closecombat"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.sedijasper.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "corruptsedimite"
+}

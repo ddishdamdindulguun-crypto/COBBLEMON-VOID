@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Qincotta",
+  "nationalPokedexNumber": 1243,
+  "primaryType": "ground",
+  "secondaryType": "poison",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 50,
+    "attack": 80,
+    "defence": 100,
+    "special_attack": 70,
+    "special_defence": 65,
+    "speed": 45
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sandveil",
+    "h:sandforce"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:mudslap",
+    "8:dig",
+    "11:earthpower",
+    "14:earthquake",
+    "17:poisonsting",
+    "20:sludge",
+    "23:sludgebomb",
+    "26:gunkshot"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.qincotta.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

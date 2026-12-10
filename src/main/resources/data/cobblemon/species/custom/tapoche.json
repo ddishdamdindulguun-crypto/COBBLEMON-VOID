@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Tapoche",
+  "nationalPokedexNumber": 1109,
+  "primaryType": "psychic",
+  "secondaryType": "water",
+  "maleRatio": 0.5,
+  "height": 16,
+  "weight": 572,
+  "baseStats": {
+    "hp": 65,
+    "attack": 60,
+    "defence": 55,
+    "special_attack": 95,
+    "special_defence": 95,
+    "speed": 40
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 120,
+  "experienceGroup": "medium_fast",
+  "catchRate": 90,
+  "eggCycles": 20,
+  "eggGroups": [
+    "field"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "synchronize",
+    "h:telepathy"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:confusion",
+    "8:psybeam",
+    "11:psychic",
+    "14:futuresight",
+    "17:watergun",
+    "20:bubblebeam",
+    "23:surf",
+    "26:hydropump"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.tapoche.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": []
+}

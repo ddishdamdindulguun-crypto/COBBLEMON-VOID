@@ -1,0 +1,61 @@
+{
+  "implemented": true,
+  "name": "Octrocity",
+  "nationalPokedexNumber": 1127,
+  "primaryType": "ground",
+  "secondaryType": "dark",
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 656,
+  "baseStats": {
+    "hp": 55,
+    "attack": 100,
+    "defence": 105,
+    "special_attack": 70,
+    "special_defence": 60,
+    "speed": 90
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 141,
+  "experienceGroup": "medium_fast",
+  "catchRate": 45,
+  "eggCycles": 20,
+  "eggGroups": [
+    "mineral"
+  ],
+  "baseFriendship": 70,
+  "abilities": [
+    "sinkingsand"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "25:mudslap",
+    "32:dig",
+    "35:earthpower",
+    "38:earthquake",
+    "41:bite",
+    "44:crunch",
+    "47:nightslash",
+    "50:darkpulse"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.octrocity.desc"
+  ],
+  "drops": {
+    "amount": 1,
+    "entries": []
+  },
+  "evolutions": [],
+  "preEvolution": "squicsand"
+}
