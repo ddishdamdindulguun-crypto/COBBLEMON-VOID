@@ -24,10 +24,14 @@ dependencies {
     modImplementation "maven.modrinth:MdwFAVRL:${project.cobblemon_version}"
     modImplementation "maven.modrinth:SszvX85I:${project.msd_version}"
     // TerraBlender (Fabric): adds the Cosmic biome to the Overworld. Check the exact version number on Modrinth if the build cannot find it.
-    modImplementation "maven.modrinth:kkmrDlKT:${project.terrablender_version}"
+    // The Modrinth maven serves the Forge file for this version number; the shared API classes (Region etc.) are identical, so compile against them only.
+    modCompileOnly "maven.modrinth:kkmrDlKT:${project.terrablender_version}"
+    compileOnly sourceSets.stub.output
     compileOnly "org.jetbrains.kotlin:kotlin-stdlib:2.0.21"
     compileOnly "org.graalvm.polyglot:polyglot:24.1.1"
 }
+
+sourceSets { stub }
 
 tasks.withType(JavaCompile).configureEach { options.release = 21 }
 java { withSourcesJar() }
