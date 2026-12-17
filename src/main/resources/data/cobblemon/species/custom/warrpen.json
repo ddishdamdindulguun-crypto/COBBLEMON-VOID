@@ -43,7 +43,8 @@
     "20:powergem",
     "25:cosmicpower",
     "30:flamethrower",
-    "35:flareblitz"
+    "35:flareblitz",
+    "40:corruption"
   ],
   "labels": [
     "custom"

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "cobblemon_void:block/cosmic_crystal_cluster"
+  }
+}

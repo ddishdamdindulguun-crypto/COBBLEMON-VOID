@@ -1,0 +1,63 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.4,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 1772346,
+    "fog_color": 3807854,
+    "water_color": 7028640,
+    "water_fog_color": 2757712,
+    "grass_color": 8081352,
+    "foliage_color": 8081352,
+    "particle": {
+      "probability": 0.012,
+      "options": {
+        "type": "minecraft:end_rod"
+      }
+    }
+  },
+  "carvers": [
+    "minecraft:cave",
+    "minecraft:cave_extra_underground",
+    "minecraft:canyon"
+  ],
+  "spawners": {},
+  "spawn_costs": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "minecraft:ore_gravel",
+      "minecraft:ore_granite_upper",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_andesite_upper",
+      "minecraft:ore_tuff",
+      "minecraft:ore_coal_upper",
+      "minecraft:ore_coal_lower",
+      "minecraft:ore_iron_upper",
+      "minecraft:ore_iron_middle",
+      "minecraft:ore_gold",
+      "minecraft:ore_redstone",
+      "minecraft:ore_diamond",
+      "minecraft:ore_lapis",
+      "minecraft:ore_copper",
+      "cobblemon_void:cosmic_stone_ore_cosmic_low",
+      "cobblemon_void:cosmic_stone_ore_cosmic_high"
+    ],
+    [],
+    [
+      "minecraft:spring_water",
+      "minecraft:spring_lava"
+    ],
+    [
+      "cobblemon_void:cosmic_pillar",
+      "cobblemon_void:cosmic_crystals"
+    ],
+    []
+  ]
+}

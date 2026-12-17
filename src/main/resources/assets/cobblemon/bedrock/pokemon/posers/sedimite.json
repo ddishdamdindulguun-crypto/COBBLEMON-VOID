@@ -23,7 +23,10 @@
       ],
       "animations": [
         "q.bedrock('sedimite','ground_idle')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('sedimite','cry')"
+      }
     },
     "walking": {
       "poseTypes": [
@@ -31,7 +34,10 @@
       ],
       "animations": [
         "q.bedrock('sedimite','ground_walk')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('sedimite','cry')"
+      }
     }
   },
   "cry": "q.bedrock_stateful('sedimite','cry')"

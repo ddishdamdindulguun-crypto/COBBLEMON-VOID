@@ -12,11 +12,18 @@
     "minecraft": "~1.21.1",
     "fabricloader": ">=0.16.0",
     "cobblemon": ">=1.8.2",
-    "mega_showdown": "*"
+    "mega_showdown": "*",
+    "terrablender": "*"
   },
   "entrypoints": {
     "main": [
       "com.cobblemonvoid.CobblemonVoid"
+    ],
+    "client": [
+      "com.cobblemonvoid.CobblemonVoidClient"
+    ],
+    "terrablender": [
+      "com.cobblemonvoid.worldgen.CosmicTerraBlender"
     ]
   }
 }
