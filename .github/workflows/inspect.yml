@@ -10,12 +10,15 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: 8.12, cache-disabled: true }
       - run: |
-          gradle printJars --no-daemon -q | tee jars.txt || true
+          set +e
+          gradle printJars --no-daemon -q > jars.txt 2>&1
           CJ=$(grep MdwFAVRL jars.txt | sed 's/JAR //'); MJ=$(grep SszvX85I jars.txt | sed 's/JAR //')
-          echo "CJ=$CJ"; echo "MJ=$MJ"
-          echo "== EVENT CLASSES"; unzip -l "$CJ" | grep -i -E "api/events/.*(HeldItem|FormChange|Evolution)" | awk '{print $4}' | head -30
-          echo "== CobblemonEvents fields"; javap -cp "$CJ" com.cobblemon.mod.common.api.events.CobblemonEvents | grep -i -E "HELD|FORM|EVOLUTION" | head -20
-          echo "== HeldItemUpdated"; unzip -l "$CJ" | grep -i "HeldItem" | awk '{print $4}' | head -20
-          echo "== FOSSIL ITEMS"; unzip -p "$CJ" assets/cobblemon/lang/en_us.json | grep -i -E '"item.cobblemon.[a-z_]*(fossil|amber)' | head -40
-          echo "== Z CRYSTALS"; unzip -l "$MJ" | grep -i -E "lang/en_us" ; unzip -p "$MJ" assets/mega_showdown/lang/en_us.json | grep -i -E '_z"|z_crystal|crystal' | head -40
-          echo "== Pokemon class"; javap -cp "$CJ" com.cobblemon.mod.common.pokemon.Pokemon | grep -i -E "species|form|HeldItem|aspects|evolve" | head -40
+          echo "== HeldItemEvent"; javap -cp "$CJ" 'com.cobblemon.mod.common.api.events.pokemon.HeldItemEvent$Post' 'com.cobblemon.mod.common.api.events.pokemon.HeldItemEvent'
+          echo "== Observable"; javap -cp "$CJ" com.cobblemon.mod.common.api.reactive.EventObservable com.cobblemon.mod.common.api.reactive.Observable | head -30
+          echo "== Pokemon"; javap -cp "$CJ" com.cobblemon.mod.common.pokemon.Pokemon | grep -i -E "Species|Form|HeldItem|AspectsAsSet|updateAspects|setSpecies|evolve|getOwnerPlayer|getEntity|getPersistentData" | head -40
+          echo "== FORMECHANGE"; javap -cp "$CJ" com.cobblemon.mod.common.api.events.battles.instruction.FormeChangeEvent
+          echo "== FOSSIL ITEMS"; unzip -p "$CJ" assets/cobblemon/lang/en_us.json | grep -i -E 'fossil|amber' | head -40
+          echo "== FOSSIL IDS"; unzip -l "$CJ" | grep -i -E "models/item/.*(fossil|amber)" | awk '{print $4}' | head -40
+          echo "== Z"; unzip -l "$MJ" | grep -i -E "models/item/.*_z" | awk '{print $4}' | head -40
+          echo "== PokemonSpecies"; javap -cp "$CJ" com.cobblemon.mod.common.api.pokemon.PokemonSpecies | grep -i -E "getByName|getByIdentifier" | head
+          echo "== done"
