@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "weight": 5,
+            "data": {
+              "Name": "minecraft:blackstone"
+            }
+          },
+          {
+            "weight": 2,
+            "data": {
+              "Name": "minecraft:magma_block"
+            }
+          },
+          {
+            "weight": 2,
+            "data": {
+              "Name": "minecraft:crying_obsidian"
+            }
+          },
+          {
+            "weight": 1,
+            "data": {
+              "Name": "cobblemon_void:cosmic_stone_ore"
+            }
+          }
+        ]
+      },
+      "rules": []
+    },
+    "target": {
+      "type": "minecraft:true"
+    },
+    "radius": {
+      "type": "minecraft:uniform",
+      "min_inclusive": 4,
+      "max_inclusive": 7
+    },
+    "half_height": 2
+  }
+}

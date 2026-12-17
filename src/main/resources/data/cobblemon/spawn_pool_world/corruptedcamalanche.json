@@ -18,7 +18,8 @@
         "biomes": [
           "#cobblemon:is_mountain",
           "cobblemon_void:cosmic_wastes"
-        ]
+        ],
+        "timeRange": "night"
       }
     }
   ]

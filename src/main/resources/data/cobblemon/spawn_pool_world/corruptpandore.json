@@ -17,7 +17,8 @@
       "condition": {
         "biomes": [
           "cobblemon_void:cosmic_wastes"
-        ]
+        ],
+        "timeRange": "night"
       }
     }
   ]

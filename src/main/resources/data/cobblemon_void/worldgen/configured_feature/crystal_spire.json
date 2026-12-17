@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:block_column",
+  "config": {
+    "direction": "up",
+    "allowed_placement": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:air"
+    },
+    "prioritize_tip": true,
+    "layers": [
+      {
+        "height": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 14,
+          "max_inclusive": 30
+        },
+        "provider": {
+          "type": "minecraft:weighted_state_provider",
+          "entries": [
+            {
+              "weight": 4,
+              "data": {
+                "Name": "minecraft:amethyst_block"
+              }
+            },
+            {
+              "weight": 2,
+              "data": {
+                "Name": "minecraft:crying_obsidian"
+              }
+            },
+            {
+              "weight": 1,
+              "data": {
+                "Name": "minecraft:budding_amethyst"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

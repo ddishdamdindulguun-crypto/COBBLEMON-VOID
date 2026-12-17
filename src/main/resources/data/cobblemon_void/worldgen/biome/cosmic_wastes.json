@@ -3,17 +3,34 @@
   "temperature": 0.4,
   "downfall": 0.0,
   "effects": {
-    "sky_color": 1772346,
-    "fog_color": 3807854,
-    "water_color": 7028640,
-    "water_fog_color": 2757712,
+    "sky_color": 2756688,
+    "fog_color": 1706542,
+    "water_color": 8073150,
+    "water_fog_color": 3871840,
     "grass_color": 8081352,
     "foliage_color": 8081352,
     "particle": {
-      "probability": 0.012,
+      "probability": 0.02,
       "options": {
         "type": "minecraft:end_rod"
       }
+    },
+    "ambient_sound": "minecraft:ambient.warped_forest.loop",
+    "mood_sound": {
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000,
+      "block_search_extent": 8,
+      "offset": 2.0
+    },
+    "additions_sound": {
+      "sound": "minecraft:ambient.warped_forest.additions",
+      "tick_chance": 0.0111
+    },
+    "music": {
+      "sound": "minecraft:music.end",
+      "min_delay": 6000,
+      "max_delay": 12000,
+      "replace_current_music": false
     }
   },
   "carvers": {
@@ -23,12 +40,25 @@
       "minecraft:canyon"
     ]
   },
-  "spawners": {},
+  "spawners": {
+    "monster": [
+      {
+        "type": "minecraft:enderman",
+        "weight": 20,
+        "minCount": 1,
+        "maxCount": 3
+      }
+    ]
+  },
   "spawn_costs": {},
   "features": [
     [],
-    [],
-    [],
+    [
+      "cobblemon_void:purple_pond"
+    ],
+    [
+      "cobblemon_void:meteor_crater"
+    ],
     [],
     [],
     [],
@@ -58,7 +88,10 @@
     ],
     [
       "cobblemon_void:cosmic_pillar",
-      "cobblemon_void:cosmic_crystals"
+      "cobblemon_void:cosmic_crystals",
+      "cobblemon_void:crystal_spire",
+      "cobblemon_void:floating_island",
+      "cobblemon_void:floating_island_core"
     ],
     []
   ]

@@ -18,7 +18,8 @@
         "biomes": [
           "cobblemon_void:cosmic_wastes"
         ],
-        "canSeeSky": false
+        "canSeeSky": false,
+        "timeRange": "night"
       }
     }
   ]
