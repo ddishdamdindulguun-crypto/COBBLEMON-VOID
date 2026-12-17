@@ -1,0 +1,21 @@
+name: inspect
+on: [workflow_dispatch]
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 21 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: 8.12, cache-disabled: true }
+      - run: |
+          gradle printJars --no-daemon -q | tee jars.txt || true
+          CJ=$(grep MdwFAVRL jars.txt | sed 's/JAR //'); MJ=$(grep SszvX85I jars.txt | sed 's/JAR //')
+          echo "CJ=$CJ"; echo "MJ=$MJ"
+          echo "== EVENT CLASSES"; unzip -l "$CJ" | grep -i -E "api/events/.*(HeldItem|FormChange|Evolution)" | awk '{print $4}' | head -30
+          echo "== CobblemonEvents fields"; javap -cp "$CJ" com.cobblemon.mod.common.api.events.CobblemonEvents | grep -i -E "HELD|FORM|EVOLUTION" | head -20
+          echo "== HeldItemUpdated"; unzip -l "$CJ" | grep -i "HeldItem" | awk '{print $4}' | head -20
+          echo "== FOSSIL ITEMS"; unzip -p "$CJ" assets/cobblemon/lang/en_us.json | grep -i -E '"item.cobblemon.[a-z_]*(fossil|amber)' | head -40
+          echo "== Z CRYSTALS"; unzip -l "$MJ" | grep -i -E "lang/en_us" ; unzip -p "$MJ" assets/mega_showdown/lang/en_us.json | grep -i -E '_z"|z_crystal|crystal' | head -40
+          echo "== Pokemon class"; javap -cp "$CJ" com.cobblemon.mod.common.pokemon.Pokemon | grep -i -E "species|form|HeldItem|aspects|evolve" | head -40

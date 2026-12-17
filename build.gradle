@@ -51,3 +51,9 @@ tasks.register('printTB') {
         }
     }
 }
+
+tasks.register('printJars') {
+    doLast {
+        configurations.compileClasspath.files.findAll { it.name.contains('MdwFAVRL') || it.name.contains('SszvX85I') }.each { println "JAR " + it }
+    }
+}
