@@ -11,6 +11,7 @@ jobs:
         with:
           gradle-version: 8.12
           cache-disabled: true
+      - run: gradle printTB --no-daemon || true
       - run: gradle build --no-daemon --refresh-dependencies
       - uses: actions/upload-artifact@v4
         with:

@@ -36,3 +36,14 @@ processResources {
     inputs.property 'version', project.version
     filesMatching('fabric.mod.json') { expand 'version': project.version }
 }
+
+tasks.register('printTB') {
+    doLast {
+        configurations.compileClasspath.files.findAll { it.name.toLowerCase().contains('kkmrdlkt') || it.name.toLowerCase().contains('terrablender') }.each { f ->
+            println "TBJAR " + f
+            new java.util.zip.ZipFile(f).withCloseable { z ->
+                z.entries().findAll { it.name.endsWith('.class') || it.name.endsWith('.json') }.take(40).each { println "TBENTRY " + it.name }
+            }
+        }
+    }
+}
