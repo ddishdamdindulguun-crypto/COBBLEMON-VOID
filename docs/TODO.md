@@ -12,6 +12,10 @@
 - Abilities needing custom code: Dune Titan, Power Origin, Projector Eyes, Sedi-Duo, Corrupted Coronation; Grand Rising not assigned to any species
 - Approximations: Handout heals foes too; Corrupted Curse only confuses; Fossil Cannon no fossil bonus; Armor Up no form change; Beckon Light only ignores abilities; Corrupted Cowardice sets flag only; Pearl Hoarder only Pearl/Big Pearl (Triple Pearl needs item)
 - Mechanics list: Grantula Sweater, Carniverge 4 colors/merge, Karmalon obscured forms, Pymood nature evolutions/Twin Flames, Natural Max Max Geyser, Psnine/Psycnine tracking
-- Mega stones, fossils, evolution item wiring
+- Mega stones; fossil/Z-crystal form changes for Crunching Jaw and Iron Craft (unconfirmed whether these are wanted as forms)
+- Sedimite and its Paradox versions (Crunching Jaw, Iron Craft) do NOT evolve into the Sedi line; only Sedimite -> Sedilock with Cosmic Stone (confirmed by DDISH 2026-12-17)
 - Questions: Crimsatu "CRIMSON FALL" = Crimson Call?; Rotato typing Ground/Poison; Peaknight evolve level (40 is a guess); roster rows 716-717
 - Real models, icons, sounds; permissions from Pokedex Fillers/RFG; README/CONTRIBUTING (later)
+
+
+Original notes (abilities, moves, mechanics) saved verbatim in docs/DDISH_NOTES_abilities_moves_mechanics.txt
