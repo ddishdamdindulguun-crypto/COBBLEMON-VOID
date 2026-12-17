@@ -2,6 +2,8 @@ plugins {
     id 'fabric-loom' version '1.9-SNAPSHOT'
 }
 
+sourceSets { stub }
+
 version = project.mod_version
 group = 'com.cobblemonvoid'
 
@@ -30,8 +32,6 @@ dependencies {
     compileOnly "org.jetbrains.kotlin:kotlin-stdlib:2.0.21"
     compileOnly "org.graalvm.polyglot:polyglot:24.1.1"
 }
-
-sourceSets { stub }
 
 tasks.withType(JavaCompile).configureEach { options.release = 21 }
 java { withSourcesJar() }
