@@ -60,7 +60,9 @@ public final class ParadoxForms {
     }
 
     public static void init() {
-        CobblemonEvents.HELD_ITEM_POST.subscribe(Priority.NORMAL, event -> update(event.getPokemon()));
+        java.util.function.Consumer<com.cobblemon.mod.common.api.events.pokemon.HeldItemEvent.Post> handler =
+                (com.cobblemon.mod.common.api.events.pokemon.HeldItemEvent.Post event) -> update(event.getPokemon());
+        CobblemonEvents.HELD_ITEM_POST.subscribe(Priority.NORMAL, handler);
     }
 
     private static String id(Species s) {
