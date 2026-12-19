@@ -10,7 +10,7 @@
 ## Not done
 - Structures: Conqueror's Tomb (Badlands), Colosseum/Sumo (need your notes)
 - Abilities needing custom code: Dune Titan, Power Origin, Projector Eyes, Sedi-Duo, Corrupted Coronation; Grand Rising not assigned to any species
-- Approximations: Handout heals foes too; Corrupted Curse only confuses; Fossil Cannon no fossil bonus; Armor Up no form change; Beckon Light only ignores abilities; Corrupted Cowardice sets flag only; Pearl Hoarder only Pearl/Big Pearl (Triple Pearl needs item)
+- Approximations: Corrupted Curse only confuses; Beckon Light only ignores abilities; Corrupted Cowardice sets flag only; Pearl Hoarder only Pearl/Big Pearl (Triple Pearl needs item)
 - Mechanics list: Grantula Sweater, Carniverge 4 colors/merge, Karmalon obscured forms, Pymood nature evolutions/Twin Flames, Natural Max Max Geyser, Psnine/Psycnine tracking
 - Mega stones; fossil/Z-crystal form changes for Crunching Jaw and Iron Craft (unconfirmed whether these are wanted as forms)
 - Sedimite and its Paradox versions (Crunching Jaw, Iron Craft) do NOT evolve into the Sedi line; only Sedimite -> Sedilock with Cosmic Stone (confirmed by DDISH 2026-12-17)
@@ -19,3 +19,5 @@
 
 
 Original notes (abilities, moves, mechanics) saved verbatim in docs/DDISH_NOTES_abilities_moves_mechanics.txt
+
+- Done 2026-12-19: Paradox forms (Crunching Jaw fossils, Iron Craft Z-Crystals) by held item; Sedimite and Corrupt Sedimite stone evolutions per roster (Sedibard meatball item and Sedidwarf trigger not wired; Corrupt Sedigiant/Fight/Genie/Dream/Guard/Ride/Lich species don't exist); Fossil Cannon fossil bonus; Armor Up type change

@@ -72,10 +72,199 @@
   },
   "evolutions": [
     {
+      "id": "sedimite_sedimage",
+      "variant": "item_interact",
+      "result": "sedimage",
+      "requiredContext": "cobblemon:fire_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedruid",
+      "variant": "item_interact",
+      "result": "sedruid",
+      "requiredContext": "cobblemon:leaf_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedimonk",
+      "variant": "item_interact",
+      "result": "sedimonk",
+      "requiredContext": "cobblemon:water_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedirouge",
+      "variant": "item_interact",
+      "result": "sedirouge",
+      "requiredContext": "cobblemon:moon_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedificer",
+      "variant": "item_interact",
+      "result": "sedificer",
+      "requiredContext": "cobblemon:thunder_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedimancer",
+      "variant": "item_interact",
+      "result": "sedimancer",
+      "requiredContext": "cobblemon:dusk_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sediranger",
+      "variant": "item_interact",
+      "result": "sediranger",
+      "requiredContext": "cobblemon:dawn_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
       "id": "sedimite_sedilock",
       "variant": "item_interact",
       "result": "sedilock",
       "requiredContext": "cobblemon_void:cosmic_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedivout",
+      "variant": "item_interact",
+      "result": "sedivout",
+      "requiredContext": "cobblemon:sun_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sediserker",
+      "variant": "item_interact",
+      "result": "sediserker",
+      "requiredContext": "cobblemon:ice_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sediric",
+      "variant": "item_interact",
+      "result": "sediric",
+      "requiredContext": "cobblemon:shiny_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedigiant",
+      "variant": "item_interact",
+      "result": "sedigiant",
+      "requiredContext": "cobblemon:everstone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_waterrobesedimental",
+      "variant": "item_interact",
+      "result": "waterrobesedimental",
+      "requiredContext": "cobblemon:damp_rock",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_firerobesedimental",
+      "variant": "item_interact",
+      "result": "firerobesedimental",
+      "requiredContext": "cobblemon:heat_rock",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sandrobesedimental",
+      "variant": "item_interact",
+      "result": "sandrobesedimental",
+      "requiredContext": "cobblemon:smooth_rock",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sleetrobesedimental",
+      "variant": "item_interact",
+      "result": "sleetrobesedimental",
+      "requiredContext": "cobblemon:icy_rock",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedifight",
+      "variant": "item_interact",
+      "result": "sedifight",
+      "requiredContext": "cobblemon:kings_rock",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedigenie",
+      "variant": "item_interact",
+      "result": "sedigenie",
+      "requiredContext": "cobblemon:float_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedidream",
+      "variant": "item_interact",
+      "result": "sedidream",
+      "requiredContext": "cobblemon:oval_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sediguard",
+      "variant": "item_interact",
+      "result": "sediguard",
+      "requiredContext": "cobblemon:hard_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sediride",
+      "variant": "item_interact",
+      "result": "sediride",
+      "requiredContext": "cobblemon:lagging_tail",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "sedimite_sedilich",
+      "variant": "item_interact",
+      "result": "sedilich",
+      "requiredContext": "cobblemon:odd_keystone",
       "consumeHeldItem": false,
       "learnableMoves": [],
       "requirements": []

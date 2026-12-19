@@ -57,5 +57,105 @@
     "amount": 1,
     "entries": []
   },
-  "evolutions": []
+  "evolutions": [
+    {
+      "id": "corruptsedimite_corruptsedimage",
+      "variant": "item_interact",
+      "result": "corruptsedimage",
+      "requiredContext": "cobblemon:fire_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedruid",
+      "variant": "item_interact",
+      "result": "corruptsedruid",
+      "requiredContext": "cobblemon:leaf_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedimonk",
+      "variant": "item_interact",
+      "result": "corruptsedimonk",
+      "requiredContext": "cobblemon:water_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedirouge",
+      "variant": "item_interact",
+      "result": "corruptsedirouge",
+      "requiredContext": "cobblemon:moon_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedificer",
+      "variant": "item_interact",
+      "result": "corruptsedificer",
+      "requiredContext": "cobblemon:thunder_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedimancer",
+      "variant": "item_interact",
+      "result": "corruptsedimancer",
+      "requiredContext": "cobblemon:dusk_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsediranger",
+      "variant": "item_interact",
+      "result": "corruptsediranger",
+      "requiredContext": "cobblemon:dawn_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedilock",
+      "variant": "item_interact",
+      "result": "corruptsedilock",
+      "requiredContext": "cobblemon_void:cosmic_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsedivout",
+      "variant": "item_interact",
+      "result": "corruptsedivout",
+      "requiredContext": "cobblemon:sun_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsediserker",
+      "variant": "item_interact",
+      "result": "corruptsediserker",
+      "requiredContext": "cobblemon:ice_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    },
+    {
+      "id": "corruptsedimite_corruptsediric",
+      "variant": "item_interact",
+      "result": "corruptsediric",
+      "requiredContext": "cobblemon:shiny_stone",
+      "consumeHeldItem": false,
+      "learnableMoves": [],
+      "requirements": []
+    }
+  ]
 }
