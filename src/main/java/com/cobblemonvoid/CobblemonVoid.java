@@ -36,6 +36,7 @@ public class CobblemonVoid implements ModInitializer {
     @Override
     public void onInitialize() {
         CustomItems.register();
+        ParadoxForms.init();
         COSMIC_STONE = Registry.register(BuiltInRegistries.ITEM, id("cosmic_stone"), new Item(new Item.Properties()));
 
         COSMIC_STONE_ORE = Registry.register(BuiltInRegistries.BLOCK, id("cosmic_stone_ore"),

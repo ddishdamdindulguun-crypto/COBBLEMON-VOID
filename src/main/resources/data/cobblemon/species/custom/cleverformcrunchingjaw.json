@@ -1,6 +1,6 @@
 {
   "implemented": true,
-  "name": "Clever Form Chrunching Jaw",
+  "name": "Clever Form Crunching Jaw",
   "nationalPokedexNumber": 1069,
   "primaryType": "rock",
   "secondaryType": "psychic",
@@ -52,7 +52,7 @@
     "paradox"
   ],
   "pokedex": [
-    "cobblemon.species.cleverformchrunchingjaw.desc"
+    "cobblemon.species.cleverformcrunchingjaw.desc"
   ],
   "drops": {
     "amount": 1,
