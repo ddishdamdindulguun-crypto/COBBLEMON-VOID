@@ -1031,5 +1031,15 @@
   "cobblemon.ability.sedifound": "Sedi-Found",
   "cobblemon.ability.sedifound.desc": "Powers up when reunited with another Sedibeetle on the same team.",
   "cobblemon.ability.void": "Void",
-  "cobblemon.ability.void.desc": "Immune to Cosmic moves and to Corrupt Pokémon. Gains +1 to all stats when a Corrupt Pokémon faints, +10 Defense per Corrupt teammate, and gains a second type from the first move it uses."
+  "cobblemon.ability.void.desc": "Immune to Cosmic moves and to Corrupt Pokémon. Gains +1 to all stats when a Corrupt Pokémon faints, +10 Defense per Corrupt teammate, and gains a second type from the first move it uses.",
+  "cobblemon.ability.dunetitan": "Dune Titan",
+  "cobblemon.ability.dunetitan.desc": "Digs underground before every Ground move, dodging attacks that come after it that turn.",
+  "cobblemon.ability.powerorigin": "Power Origin",
+  "cobblemon.ability.powerorigin.desc": "Forces every Pokémon on the field that can Mega Evolve to do so when this Pokémon switches in.",
+  "cobblemon.ability.projectoreyes": "Projector Eyes",
+  "cobblemon.ability.projectoreyes.desc": "Projects an illusion onto a teammate at the start of battle, raising its evasion.",
+  "cobblemon.ability.sediduo": "Sedi-Duo",
+  "cobblemon.ability.sediduo.desc": "The rider and the steed attack one after the other. The steed deals 50% damage.",
+  "cobblemon.ability.corruptedcoronation": "Corrupted Coronation",
+  "cobblemon.ability.corruptedcoronation.desc": "Gains a random corrupted effect every turn."
 }

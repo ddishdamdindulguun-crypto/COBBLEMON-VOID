@@ -57,5 +57,246 @@
     "amount": 1,
     "entries": []
   },
-  "evolutions": []
+  "evolutions": [
+    {
+      "id": "pymood_gleeruption_adamant",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=adamant"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_brave",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=brave"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_serious",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=serious"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_bold",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=bold"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_jolly",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=jolly"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_hasty",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=hasty"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_hardy",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=hardy"
+        }
+      ]
+    },
+    {
+      "id": "pymood_gleeruption_rash",
+      "variant": "level_up",
+      "result": "gleeruption",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=rash"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_lonely",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=lonely"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_brash",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=brash"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_docile",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=docile"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_impish",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=impish"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_lax",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=lax"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_quiet",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=quiet"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_naive",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=naive"
+        }
+      ]
+    },
+    {
+      "id": "pymood_scorow_timid",
+      "variant": "level_up",
+      "result": "scorow",
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 16
+        },
+        {
+          "variant": "properties",
+          "target": "nature=timid"
+        }
+      ]
+    }
+  ]
 }

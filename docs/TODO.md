@@ -21,3 +21,6 @@
 Original notes (abilities, moves, mechanics) saved verbatim in docs/DDISH_NOTES_abilities_moves_mechanics.txt
 
 - Done 2026-12-19: Paradox forms (Crunching Jaw fossils, Iron Craft Z-Crystals) by held item; Sedimite and Corrupt Sedimite stone evolutions per roster (Sedibard meatball item and Sedidwarf trigger not wired; Corrupt Sedigiant/Fight/Genie/Dream/Guard/Ride/Lich species don't exist); Fossil Cannon fossil bonus; Armor Up type change
+
+- Done 2026-12-22: abilities Dune Titan (Drakune), Power Origin (Tuaitian), Projector Eyes (Reeleon, approximated as +1 evasion on ally), Sedi-Duo (Sediride), Corrupted Coronation (Mega Corrupt Sedimite, random effect each turn); Pymood evolves at level 16 by nature into Gleeruption (positive) or Scorow (negative)
+- Still open: Twin Flame fusion (Gleeruption+Scorow -> Cerbament), Karmalon obscured forms, Carniverge 4 colors + merge, Grantula Sweater, Psycnine tracking, Titatide Natural Max (Max Geyser at 60), Grand Rising (unassigned)
