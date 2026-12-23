@@ -10,7 +10,7 @@
     "grass_color": 8081352,
     "foliage_color": 8081352,
     "particle": {
-      "probability": 0.02,
+      "probability": 0.004,
       "options": {
         "type": "minecraft:end_rod"
       }
@@ -33,13 +33,7 @@
       "replace_current_music": false
     }
   },
-  "carvers": {
-    "air": [
-      "minecraft:cave",
-      "minecraft:cave_extra_underground",
-      "minecraft:canyon"
-    ]
-  },
+  "carvers": {},
   "spawners": {
     "monster": [
       {
@@ -63,35 +57,13 @@
     [],
     [],
     [
-      "minecraft:ore_dirt",
-      "minecraft:ore_gravel",
-      "minecraft:ore_granite_upper",
-      "minecraft:ore_diorite_upper",
-      "minecraft:ore_andesite_upper",
-      "minecraft:ore_tuff",
-      "minecraft:ore_coal_upper",
-      "minecraft:ore_coal_lower",
-      "minecraft:ore_iron_upper",
-      "minecraft:ore_iron_middle",
-      "minecraft:ore_gold",
-      "minecraft:ore_redstone",
-      "minecraft:ore_diamond",
-      "minecraft:ore_lapis",
-      "minecraft:ore_copper",
       "cobblemon_void:cosmic_stone_ore_cosmic_low",
       "cobblemon_void:cosmic_stone_ore_cosmic_high"
     ],
     [],
+    [],
     [
-      "minecraft:spring_water",
-      "minecraft:spring_lava"
-    ],
-    [
-      "cobblemon_void:cosmic_pillar",
-      "cobblemon_void:cosmic_crystals",
-      "cobblemon_void:crystal_spire",
-      "cobblemon_void:floating_island",
-      "cobblemon_void:floating_island_core"
+      "cobblemon_void:cosmic_crystals"
     ],
     []
   ]

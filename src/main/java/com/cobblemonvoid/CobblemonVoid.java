@@ -3,6 +3,7 @@ package com.cobblemonvoid;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
+import net.fabricmc.fabric.api.biome.v1.TheEndBiomes;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -37,6 +38,10 @@ public class CobblemonVoid implements ModInitializer {
     public void onInitialize() {
         CustomItems.register();
         ParadoxForms.init();
+        // Cosmic Wastes generate on the outer End islands (and a little on the barrens around them).
+        ResourceKey<net.minecraft.world.level.biome.Biome> cosmicWastes = ResourceKey.create(Registries.BIOME, id("cosmic_wastes"));
+        TheEndBiomes.addSmallIslandsBiome(cosmicWastes, 3.0);
+        TheEndBiomes.addBarrensBiome(Biomes.END_BARRENS, cosmicWastes, 1.0);
         COSMIC_STONE = Registry.register(BuiltInRegistries.ITEM, id("cosmic_stone"), new Item(new Item.Properties()));
 
         COSMIC_STONE_ORE = Registry.register(BuiltInRegistries.BLOCK, id("cosmic_stone_ore"),

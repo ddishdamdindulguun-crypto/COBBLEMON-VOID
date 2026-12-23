@@ -2,8 +2,6 @@ plugins {
     id 'fabric-loom' version '1.9-SNAPSHOT'
 }
 
-sourceSets { stub }
-
 version = project.mod_version
 group = 'com.cobblemonvoid'
 
@@ -25,10 +23,6 @@ dependencies {
     // Cobblemon and Mega Showdown from Modrinth's maven (version = Modrinth "version number")
     modImplementation "maven.modrinth:MdwFAVRL:${project.cobblemon_version}"
     modImplementation "maven.modrinth:SszvX85I:${project.msd_version}"
-    // TerraBlender (Fabric): adds the Cosmic biome to the Overworld. Check the exact version number on Modrinth if the build cannot find it.
-    // The Modrinth maven serves the Forge file for this version number; the shared API classes (Region etc.) are identical, so compile against them only.
-    modCompileOnly "maven.modrinth:kkmrDlKT:${project.terrablender_version}"
-    compileOnly sourceSets.stub.output
     compileOnly "org.jetbrains.kotlin:kotlin-stdlib:2.0.21"
     compileOnly "org.graalvm.polyglot:polyglot:24.1.1"
 }
@@ -39,17 +33,6 @@ java { withSourcesJar() }
 processResources {
     inputs.property 'version', project.version
     filesMatching('fabric.mod.json') { expand 'version': project.version }
-}
-
-tasks.register('printTB') {
-    doLast {
-        configurations.compileClasspath.files.findAll { it.name.toLowerCase().contains('kkmrdlkt') || it.name.toLowerCase().contains('terrablender') }.each { f ->
-            println "TBJAR " + f
-            new java.util.zip.ZipFile(f).withCloseable { z ->
-                z.entries().findAll { it.name.endsWith('.class') || it.name.endsWith('.json') }.take(40).each { println "TBENTRY " + it.name }
-            }
-        }
-    }
 }
 
 tasks.register('printJars') {

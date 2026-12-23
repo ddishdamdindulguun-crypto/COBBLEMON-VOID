@@ -4,7 +4,7 @@
 - Cosmic Wastes biome (TerraBlender), custom items, Pawnut/Peaknight, 431-species roster
 - 44 custom abilities, 37 custom moves, Sedimite/Sedilock cosmic spawns
 
-## Test first (new world, TerraBlender Fabric 1.21.1 in mods)
+## Test first (new world, no TerraBlender needed any more)
 - Game loads, species names/types OK, /locate biome cobblemon_void:cosmic_wastes works, battles run custom moves
 
 ## Not done
@@ -24,3 +24,4 @@ Original notes (abilities, moves, mechanics) saved verbatim in docs/DDISH_NOTES_
 
 - Done 2026-12-22: abilities Dune Titan (Drakune), Power Origin (Tuaitian), Projector Eyes (Reeleon, approximated as +1 evasion on ally), Sedi-Duo (Sediride), Corrupted Coronation (Mega Corrupt Sedimite, random effect each turn); Pymood evolves at level 16 by nature into Gleeruption (positive) or Scorow (negative)
 - Still open: Twin Flame fusion (Gleeruption+Scorow -> Cerbament), Karmalon obscured forms, Carniverge 4 colors + merge, Grantula Sweater, Psycnine tracking, Titatide Natural Max (Max Geyser at 60), Grand Rising (unassigned)
+- 2026-12-23: Cosmic Wastes moved to the outer End islands (Fabric API, no TerraBlender); pillars, spires and floating islands removed; star particles reduced
