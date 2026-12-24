@@ -38,6 +38,7 @@ public class CobblemonVoid implements ModInitializer {
     public void onInitialize() {
         CustomItems.register();
         ParadoxForms.init();
+        Sewing.init();
         // Cosmic Wastes generate on the outer End islands (and a little on the barrens around them).
         ResourceKey<net.minecraft.world.level.biome.Biome> cosmicWastes = ResourceKey.create(Registries.BIOME, id("cosmic_wastes"));
         TheEndBiomes.addSmallIslandsBiome(cosmicWastes, 3.0);

@@ -34,7 +34,8 @@ public final class CustomItems {
             "burrow_fossil",
             "impact_fossil",
             "melody_fossil",
-            "meteor_fragment"
+            "meteor_fragment",
+            "grantula_sweater"
     };
     public static final List<Item> ITEMS = new ArrayList<>();
 

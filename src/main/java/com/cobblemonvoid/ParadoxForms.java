@@ -35,6 +35,7 @@ public final class ParadoxForms {
         FOSSILS.put("skull", "blastformcrunchingjaw");
         FOSSILS.put("shield", "hammerformcrunchingjaw");
         FOSSILS.put("armor", "hammerformcrunchingjaw");
+        FOSSILS.put("hammer", "hammerformcrunchingjaw");
         FOSSILS.put("plume", "dodoformcrunchingjaw");
         FOSSILS.put("shell", "jawformcrunchingjaw");
         FOSSILS.put("cover", "jawformcrunchingjaw");
